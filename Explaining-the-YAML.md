@@ -1,10 +1,10 @@
 # What is the YAML?
 
-YAML is "Yet Another Markdown Language", it is a human readble format that we use to tell TreeVal a number of things. This includes; assembly location, telomere motif, pacbio data files (in fasta.gz format) and HiC cram files. The full Yaml is detailed below.
+YAML is "Yet Another Markdown Language", it is a human readable format that we use to tell TreeVal a number of things. This includes; assembly location, telomere motif, pacbio data files (in fasta.gz format) and HiC cram files. The full Yaml is detailed below.
 
 # YAML contents
 
-The following is an example YAML file we have used during production. This contains some annotations we beleive to be helpful, information on the gene_alignment, synteny, pacbio and hic will be explained further HERE.
+The following is an example YAML file we have used during production. This contains some annotations we beleive to be helpful, information on the alignment, synteny, pacbio and hic will be explained further HERE.
 
 ```bash
 assembly:
@@ -28,7 +28,7 @@ self_comp:
   mummer_chunk: 10 # Mummer chunking of 10 is great for most <3Gb Assemblies, larger than this may require an increase.
 synteny:
   synteny_genome_path: /lustre/scratch123/tol/resources/treeval/synteny/
-outdir: "NEEDS TESTING"
+outdir: "" # This is currently not in use
 intron:
   size: "50k" # This shouldn't need changing, this is an argument for miniprot.
 telomere:
